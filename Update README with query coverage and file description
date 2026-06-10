@@ -1,0 +1,23 @@
+# sql-sqlite-practice
+SQL practice using SQLite and Python — JOIN, GROUP BY, HAVING, CASE WHEN, NULL handling
+# SQL & SQLite Practice — Relational DB + Query Exercises
+
+Hands-on SQL practice using Python, SQLite, and Pandas across
+e-commerce, Titanic, and Iris datasets.
+
+## What's Covered
+- Designed a 5-table relational schema (customers, products,
+  orders, order_items, reviews) with foreign key constraints
+- JOIN: INNER JOIN, LEFT JOIN, 3-way JOINs with table aliases
+- Aggregation: GROUP BY, HAVING, ORDER BY, DISTINCT
+- Filtering: WHERE, BETWEEN, IN, AND/OR
+- Null handling: IS NULL, IS NOT NULL, COALESCE
+- CASE WHEN for conditional column logic
+- Loaded query results into Pandas via pd.read_sql_query()
+- Exported results to Excel using df.to_excel()
+
+## Tools Used
+Python · SQLite · Pandas · Jupyter Notebook · Google Colab
+
+## Files
+- `sql-sqlite-practice.ipynb` — full practice notebook (40+ queries)
